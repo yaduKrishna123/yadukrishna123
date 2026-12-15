@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yadu Krishna M — Software Engineer</title>
+  <desc id="desc">Midnight engineering banner with a full-stack, AI, and cloud system diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090D18"/>
+      <stop offset=".62" stop-color="#10172A"/>
+      <stop offset="1" stop-color="#141E38"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke="#7DD3FC" stroke-opacity=".12">
+    <path d="M760 24H1190M760 56H1140M760 88H1220M760 120H1090M760 152H1170M760 184H1210M760 216H1120M760 248H1195M760 280H1080M760 312H1160"/>
+  </g>
+  <g transform="translate(72 64)">
+    <rect width="58" height="58" rx="16" fill="#111827" stroke="#22D3EE" stroke-opacity=".6"/>
+    <path d="M17 17L30 29L17 41M33 41H45" fill="none" stroke="url(#cyan)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="82" y="16" fill="#A5B4FC" font-family="Segoe UI, Arial" font-size="15" font-weight="700" letter-spacing="4">SOFTWARE ENGINEER</text>
+    <text x="82" y="78" fill="#F8FAFC" font-family="Segoe UI, Arial" font-size="47" font-weight="750">Yadu Krishna M</text>
+    <rect x="82" y="98" width="430" height="3" rx="2" fill="url(#cyan)">
+      <animate attributeName="width" values="430;390;430" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <text x="82" y="134" fill="#CBD5E1" font-family="Segoe UI, Arial" font-size="21">4+ years building full-stack systems</text>
+    <text x="82" y="166" fill="#94A3B8" font-family="Segoe UI, Arial" font-size="17">JavaScript / TypeScript • AI Applications • Cloud Infrastructure</text>
+  </g>
+  <g transform="translate(914 118)">
+    <circle cx="86" cy="62" r="72" fill="#111827" stroke="#22D3EE" stroke-opacity=".22"/>
+    <circle cx="86" cy="62" r="46" fill="#0B1222" stroke="#8B5CF6" stroke-opacity=".5"/>
+    <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity=".8">
+      <circle cx="86" cy="62" r="9"/>
+      <path d="M86 53V25M86 71V99M77 62H49M95 62H123"/>
+      <circle cx="86" cy="25" r="4" fill="#22D3EE"/>
+      <circle cx="86" cy="99" r="4" fill="#22D3EE"/>
+      <circle cx="49" cy="62" r="4" fill="#A3E635"/>
+      <circle cx="123" cy="62" r="4" fill="#8B5CF6"/>
+    </g>
+    <g stroke="#94A3B8" stroke-width="1" opacity=".7">
+      <path d="M86 25L49 62M86 25L123 62M49 62L86 99M123 62L86 99"/>
+    </g>
+  </g>
+</svg>
