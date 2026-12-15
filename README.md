@@ -1,96 +1,166 @@
 <div align="center">
-
+  <img src="./assets/engineering-hero.svg" alt="Yadu Krishna M, Software Engineer with 4+ years of full-stack experience" width="100%">
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://github.com/yadukrishna123">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
-  </a>
-  <a href="https://www.linkedin.com/in/yadu-krishnan-m-b61315235/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
-  </a>
-  <a href="https://regal-sunburst-139b7a.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=netlify&logoColor=0B1120" alt="Personal portfolio">
-  </a>
-  <a href="mailto:mailmeyadukrishnanm3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yadu Krishna M">
-  </a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yadukrishna123)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yadu-krishnan-m-b61315235/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=netlify&logoColor=0B1120)](https://regal-sunburst-139b7a.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mailmeyadukrishnanm3@gmail.com)
+
 </div>
 
-## About
+## Engineering Profile
 
-I am **Yadu Krishna M**, a full-stack developer from India focused on building complete, practical web applications. I work across JavaScript application development, Node.js services, Python, and database-backed systems, with an interest in creating clean, maintainable developer experiences.
+Software engineer with **4+ years of experience** building full-stack applications across JavaScript and Python ecosystems. I work from application interfaces and APIs through cloud deployment, with a growing focus on **AI-powered application engineering**.
 
-- **Current focus:** Full-stack web development
-- **Currently learning:** Vue.js and React.js
-- **Working with:** C, JavaScript, TypeScript, Python, Angular, React.js, Node.js, and the MERN ecosystem
-- **Ask me about:** C, Node.js, JavaScript, Python, and full-stack web development
+| Area | Engineering Direction |
+|---|---|
+| Full-Stack | Practical web application development across frontend and backend |
+| Modern Web | JavaScript, TypeScript, Angular, and React |
+| Backend | Node.js, Express.js, NestJS, and REST API development |
+| AI Engineering | Generative AI, LLM integration, RAG concepts, and local model experimentation |
+| Infrastructure | AWS, ECS, Docker, Redis, CI/CD, and application deployment |
 
 ---
 
-## Technology Stack
+## Development Core
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Languages</strong><br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42">
+    <td width="33%" valign="top" align="center">
+      <strong>LANGUAGES</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="52" height="52">
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="52" height="52">
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="52" height="52">
     </td>
-    <td width="33%" valign="top">
-      <strong>Frontend</strong><br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="AngularJS" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="42" height="42">
+    <td width="33%" valign="top" align="center">
+      <strong>FRONTEND</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" width="52" height="52">
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="52" height="52">
     </td>
-    <td width="34%" valign="top">
-      <strong>Backend &amp; APIs</strong><br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="42" height="42">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>Databases</strong><br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="42" height="42">&nbsp;
-      <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="Microsoft SQL Server" width="42" height="42">
-    </td>
-    <td valign="top">
-      <strong>Developer Tools</strong><br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42">&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Adobe Photoshop" width="42" height="42">
-    </td>
-    <td valign="top">
-      <strong>Engineering Profile</strong><br><br>
-      Full-stack development<br>
-      Backend application development<br>
-      Database-backed applications
+    <td width="34%" valign="top" align="center">
+      <strong>BACKEND</strong><br><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="52" height="52">
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="52" height="52">
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="52" height="52">
     </td>
   </tr>
 </table>
 
 ---
 
-## GitHub Overview
+## AI Engineering Lab
+
+<div align="center">
+  <img src="./assets/ai-lab.svg" alt="Generative AI workflow from data and retrieval through language models to application integration" width="100%">
+</div>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>WORKING WITH</strong><br><br>
+      Python AI ecosystem<br>
+      OpenAI API / SDK<br>
+      Large Language Models<br>
+      AI Application Development
+    </td>
+    <td width="33%" valign="top">
+      <strong>EXPLORING</strong><br><br>
+      LangChain and LlamaIndex<br>
+      Hugging Face and Transformers<br>
+      RAG Architecture<br>
+      Gemini API
+    </td>
+    <td width="34%" valign="top">
+      <strong>LEARNING &amp; EXPERIMENTING</strong><br><br>
+      PyTorch and TensorFlow<br>
+      Ollama and Local LLMs<br>
+      Prompt Engineering<br>
+      Model Integration
+    </td>
+  </tr>
+</table>
+
+---
+
+## Cloud & Infrastructure
+
+<div align="center">
+  <img src="./assets/cloud-flow.svg" alt="Application, container, cloud, deployment, and caching infrastructure flow" width="100%">
+</div>
+
+<table>
+  <tr>
+    <td width="20%" align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48"><br><strong>Docker</strong>
+    </td>
+    <td width="20%" align="center">
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="Amazon Web Services"><br><strong>AWS</strong>
+    </td>
+    <td width="20%" align="center">
+      <img src="https://img.shields.io/badge/ECS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon ECS"><br><strong>ECS</strong>
+    </td>
+    <td width="20%" align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48"><br><strong>Redis</strong>
+    </td>
+    <td width="20%" align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="CI/CD with GitHub" width="48" height="48"><br><strong>CI / CD</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Musicy</h3>
+      <p>Static Android app download landing page with version, platform, and download presentation.</p>
+      <p><strong>HTML · CSS · JavaScript</strong></p>
+      <a href="https://github.com/yaduKrishna123/musicy-the-music-app">Repository</a>
+    </td>
+    <td valign="top">
+      <h3>PDF to PPTX Converter</h3>
+      <p>Python utility for converting PDF content into PowerPoint presentation output.</p>
+      <p><strong>Python</strong></p>
+      <a href="https://github.com/yaduKrishna123/pdf-to-pptx-converter">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Developer Portfolio</h3>
+      <p>Personal portfolio showcasing projects and engineering interests.</p>
+      <p><strong>Web Portfolio</strong></p>
+      <a href="https://regal-sunburst-139b7a.netlify.app/">Live Website</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Analytics
 
 <div align="center">
   <a href="https://github.com/yadukrishna123">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=yadukrishna123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Yadu Krishna M GitHub statistics">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=yadukrishna123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Yadu Krishna M GitHub profile statistics">
   </a>
   <a href="https://github.com/yadukrishna123">
     <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yadukrishna123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Yadu Krishna M most-used programming languages">
   </a>
 </div>
+
+<br>
 
 <div align="center">
   <a href="https://github.com/yadukrishna123">
@@ -100,61 +170,15 @@ I am **Yadu Krishna M**, a full-stack developer from India focused on building c
 
 ---
 
-## Featured Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Developer Portfolio</h3>
-      <p>My personal developer portfolio and project showcase.</p>
-      <p>
-        <strong>Focus</strong><br>
-        Personal presentation &amp; project showcase
-      </p>
-      <p>
-        <a href="https://regal-sunburst-139b7a.netlify.app/">View Live Site</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>GitHub Profile</h3>
-      <p>Repository and contribution activity hosted on GitHub.</p>
-      <p>
-        <strong>Explore</strong><br>
-        Repositories &amp; contribution activity
-      </p>
-      <p>
-        <a href="https://github.com/yadukrishna123">Visit GitHub</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## Professional Focus
-
-- **Role:** Full-Stack Developer
-- **Primary interests:** Web application development, JavaScript ecosystems, backend systems, and database-backed products
-- **Learning:** Vue.js and React.js
-- **Location:** India
-
----
-
 ## Connect
 
-I am open to professional conversations, collaboration opportunities, and interesting software development work.
+Open to conversations about software engineering, AI application development, full-stack systems, and infrastructure.
 
 <div align="center">
-  <a href="https://github.com/yadukrishna123">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/yadu-krishnan-m-b61315235/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/yadu_krishnaz/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="mailto:mailmeyadukrishnanm3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yadukrishna123)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yadu-krishnan-m-b61315235/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=netlify&logoColor=0B1120)](https://regal-sunburst-139b7a.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mailmeyadukrishnanm3@gmail.com)
+
 </div>
