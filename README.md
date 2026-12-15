@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Yadu Krishna M - Full-Stack Developer" width="100%">
+
 </div>
 
 <br>
